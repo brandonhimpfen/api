@@ -1,0 +1,44 @@
+[
+  {
+    "id": "wordpress",
+    "name": "WordPress",
+    "category": "cms",
+    "description": "Open-source content management system widely used for blogs, publications, and custom sites.",
+    "website": "https://wordpress.org"
+  },
+  {
+    "id": "ghost",
+    "name": "Ghost",
+    "category": "publishing",
+    "description": "Publishing platform focused on newsletters, memberships, and independent media.",
+    "website": "https://ghost.org"
+  },
+  {
+    "id": "substack",
+    "name": "Substack",
+    "category": "newsletter-publishing",
+    "description": "Newsletter and publication platform with built-in subscriptions and audience tools.",
+    "website": "https://substack.com"
+  },
+  {
+    "id": "medium",
+    "name": "Medium",
+    "category": "publishing",
+    "description": "Hosted writing platform for essays, articles, and audience discovery.",
+    "website": "https://medium.com"
+  },
+  {
+    "id": "jekyll",
+    "name": "Jekyll",
+    "category": "static-site-generator",
+    "description": "Static site generator commonly used with GitHub Pages and Markdown-based publishing.",
+    "website": "https://jekyllrb.com"
+  },
+  {
+    "id": "hugo",
+    "name": "Hugo",
+    "category": "static-site-generator",
+    "description": "Fast static site generator for blogs, documentation, and content-heavy websites.",
+    "website": "https://gohugo.io"
+  }
+]

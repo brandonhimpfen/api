@@ -1,0 +1,72 @@
+[
+  {
+    "id": "audience-overview",
+    "name": "Audience Overview",
+    "category": "profile",
+    "description": "A concise description of the publication, niche, audience, and editorial focus.",
+    "recommended": true
+  },
+  {
+    "id": "monthly-pageviews",
+    "name": "Monthly Pageviews",
+    "category": "traffic",
+    "description": "Average monthly pageviews over a recent reporting period.",
+    "recommended": true
+  },
+  {
+    "id": "monthly-unique-visitors",
+    "name": "Monthly Unique Visitors",
+    "category": "traffic",
+    "description": "Average monthly unique visitors over a recent reporting period.",
+    "recommended": true
+  },
+  {
+    "id": "email-subscribers",
+    "name": "Email Subscribers",
+    "category": "audience",
+    "description": "Newsletter or mailing list subscriber count, ideally with open and click rate context.",
+    "recommended": true
+  },
+  {
+    "id": "social-reach",
+    "name": "Social Reach",
+    "category": "audience",
+    "description": "Follower counts and relevant engagement context for active social platforms.",
+    "recommended": true
+  },
+  {
+    "id": "audience-demographics",
+    "name": "Audience Demographics",
+    "category": "audience",
+    "description": "High-level audience location, age range, interests, and travel preferences where available.",
+    "recommended": false
+  },
+  {
+    "id": "content-formats",
+    "name": "Content Formats",
+    "category": "offerings",
+    "description": "Available collaboration formats such as sponsored posts, newsletters, guides, social content, photography, or video.",
+    "recommended": true
+  },
+  {
+    "id": "case-studies",
+    "name": "Case Studies",
+    "category": "proof",
+    "description": "Examples of previous collaborations, outcomes, deliverables, and campaign context.",
+    "recommended": true
+  },
+  {
+    "id": "rates",
+    "name": "Rates",
+    "category": "commercial",
+    "description": "Starting rates, package ranges, or instruction to request a custom quote.",
+    "recommended": false
+  },
+  {
+    "id": "contact-details",
+    "name": "Contact Details",
+    "category": "contact",
+    "description": "Preferred contact method for partnerships, campaigns, press, or sponsorship inquiries.",
+    "recommended": true
+  }
+]

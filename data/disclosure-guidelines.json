@@ -1,0 +1,44 @@
+[
+  {
+    "id": "sponsored-content",
+    "name": "Sponsored Content",
+    "category": "commercial-relationship",
+    "description": "Clearly disclose when a brand paid for or materially influenced content.",
+    "example_label": "Sponsored"
+  },
+  {
+    "id": "affiliate-links",
+    "name": "Affiliate Links",
+    "category": "commercial-relationship",
+    "description": "Disclose when links may generate commission or referral compensation.",
+    "example_label": "Affiliate disclosure"
+  },
+  {
+    "id": "gifted-products-or-trips",
+    "name": "Gifted Products or Trips",
+    "category": "material-benefit",
+    "description": "Disclose complimentary travel, accommodation, products, services, or experiences.",
+    "example_label": "Gifted experience"
+  },
+  {
+    "id": "hosted-travel",
+    "name": "Hosted Travel",
+    "category": "material-benefit",
+    "description": "Identify when transportation, lodging, tours, meals, or activities were hosted or comped.",
+    "example_label": "Hosted trip"
+  },
+  {
+    "id": "review-independence",
+    "name": "Review Independence",
+    "category": "editorial-standards",
+    "description": "State whether opinions, recommendations, or reviews remain editorially independent.",
+    "example_label": "Editorial note"
+  },
+  {
+    "id": "platform-specific-labels",
+    "name": "Platform-Specific Labels",
+    "category": "platform-compliance",
+    "description": "Use required platform labels or tools where available, such as paid partnership labels.",
+    "example_label": "Paid partnership"
+  }
+]

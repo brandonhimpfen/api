@@ -1,0 +1,58 @@
+[
+  {
+    "id": "google-search-console",
+    "name": "Google Search Console",
+    "category": "seo",
+    "description": "Tool for monitoring search performance, indexing, and technical search visibility.",
+    "website": "https://search.google.com/search-console"
+  },
+  {
+    "id": "google-analytics",
+    "name": "Google Analytics",
+    "category": "analytics",
+    "description": "Web analytics platform for measuring traffic, events, and audience behavior.",
+    "website": "https://analytics.google.com"
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "category": "design",
+    "description": "Design platform for graphics, media kits, social posts, and presentation assets.",
+    "website": "https://www.canva.com"
+  },
+  {
+    "id": "buffer",
+    "name": "Buffer",
+    "category": "social-media",
+    "description": "Social media scheduling and publishing tool.",
+    "website": "https://buffer.com"
+  },
+  {
+    "id": "mailchimp",
+    "name": "Mailchimp",
+    "category": "email",
+    "description": "Email marketing platform for newsletters, automation, and audience management.",
+    "website": "https://mailchimp.com"
+  },
+  {
+    "id": "convertkit",
+    "name": "Kit",
+    "category": "email",
+    "description": "Email marketing and creator commerce platform formerly known as ConvertKit.",
+    "website": "https://kit.com"
+  },
+  {
+    "id": "grammarly",
+    "name": "Grammarly",
+    "category": "writing",
+    "description": "Writing assistant for grammar, clarity, tone, and editing support.",
+    "website": "https://www.grammarly.com"
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "category": "development",
+    "description": "Code hosting and collaboration platform useful for open datasets, static sites, and public resources.",
+    "website": "https://github.com"
+  }
+]

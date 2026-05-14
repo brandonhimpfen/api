@@ -1,0 +1,14 @@
+{
+  "name": "brandonhimpfen-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cloudflare Pages API for public reference datasets across travel, publishing, and creator infrastructure.",
+  "scripts": {
+    "validate": "node scripts/validate-data.js",
+    "dev": "wrangler pages dev public --compatibility-date=2026-05-14"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "type": "module"
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "booking-com-affiliate-partner-program",
+    "name": "Booking.com Affiliate Partner Program",
+    "category": "accommodation",
+    "description": "Affiliate program for accommodation booking referrals.",
+    "website": "https://www.booking.com/affiliate-program/v2/index.html"
+  },
+  {
+    "id": "getyourguide-partner-program",
+    "name": "GetYourGuide Partner Program",
+    "category": "tours-activities",
+    "description": "Partner program for tours, attractions, and activities.",
+    "website": "https://partner.getyourguide.com"
+  },
+  {
+    "id": "viator-partner-program",
+    "name": "Viator Partner Program",
+    "category": "tours-activities",
+    "description": "Affiliate program for tours, activities, and travel experiences.",
+    "website": "https://www.viator.com/partner"
+  },
+  {
+    "id": "amazon-associates",
+    "name": "Amazon Associates",
+    "category": "retail",
+    "description": "Affiliate program for retail product recommendations and gear guides.",
+    "website": "https://affiliate-program.amazon.com"
+  },
+  {
+    "id": "cj-affiliate",
+    "name": "CJ Affiliate",
+    "category": "network",
+    "description": "Affiliate network with travel, retail, and service advertisers.",
+    "website": "https://www.cj.com"
+  },
+  {
+    "id": "impact",
+    "name": "impact.com",
+    "category": "network",
+    "description": "Partnership management platform used by many brands and affiliate programs.",
+    "website": "https://impact.com"
+  }
+]
